@@ -1,0 +1,119 @@
+/* Profile page styles */
+.profile-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.25rem;
+  color: var(--text-color);
+  background: var(--bg-color);
+}
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.profile-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--button-bg);
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.profile-pill {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.profile-business {
+  background: var(--button-bg);
+  color: var(--button-text);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.profile-address {
+  background: var(--input-bg);
+  color: var(--text-color);
+  border: 1px solid var(--input-border);
+}
+
+.profile-stats {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.profile-stat {
+  flex: 1;
+  padding: 1rem;
+  background: var(--bg-color);
+  border: 1px solid var(--input-border);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 180px;
+}
+
+.profile-stat-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+  color: var(--text-color);
+}
+
+.profile-stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.profile-sep {
+  border: none;
+  height: 1px;
+  background: var(--input-border);
+  margin: 1rem 0;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.75rem;
+}
+
+.profile-grid-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--input-border);
+  background: #000;
+  height: 180px;
+}
+
+.profile-grid-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

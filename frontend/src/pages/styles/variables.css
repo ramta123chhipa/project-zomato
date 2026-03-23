@@ -1,0 +1,27 @@
+:root {
+  /* Light theme variables */
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --input-bg: #f9f9f9;
+  --input-border: #cccccc;
+  --button-bg: #007bff;
+  --button-text: #ffffff;
+  --button-hover: #0056b3;
+  --link-color: #007bff;
+  --error-color: #dc3545;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark theme variables */
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --input-bg: #2a2a2a;
+    --input-border: #555555;
+    --button-bg: #1e90ff;
+    --button-text: #ffffff;
+    --button-hover: #0066cc;
+    --link-color: #1e90ff;
+    --error-color: #ff6b6b;
+  }
+}
